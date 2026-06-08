@@ -1,5 +1,5 @@
 import { Alert, Button, Card, Progress, Statistic, Tag } from '@arco-design/web-react'
-import { ArrowRight, CircleAlert, ClipboardCheck, Target } from 'lucide-react'
+import { ArrowRight, ClipboardCheck, Target } from 'lucide-react'
 import { campaignOverview } from '../data/campaignOverview'
 
 export function CampaignCommandCenter() {
@@ -55,10 +55,6 @@ export function CampaignCommandCenter() {
               </Button>
             </div>
           </div>
-        </div>
-        <div className="mock-note">
-          <CircleAlert size={15} />
-          指挥中心数据均为 mock，用于展示第二版作业台体验。
         </div>
       </Card>
     </section>

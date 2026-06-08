@@ -43,6 +43,6 @@ export const inquiries: CreatorInquiry[] = [
     manualScript:
       '您好，想咨询成都餐饮门店视频号探店合作，包含团购挂载和素材授权，方便报价吗？',
     schedule: '2026-06-18 至 2026-06-25',
-    notes: 'mock 状态：已发送，等待达人回复。',
+    notes: '已发送，等待达人回复。',
   },
 ]

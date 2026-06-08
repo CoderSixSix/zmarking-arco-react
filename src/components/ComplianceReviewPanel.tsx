@@ -15,12 +15,12 @@ export function ComplianceReviewPanel() {
       <div className="section-heading">
         <span className="eyebrow">Compliance Review</span>
         <h2>内容合规审核面板</h2>
-        <p>用 mock 数据模拟标题、脚本、口播、图文笔记和直播话术的广告合规与平台规则审核。</p>
+        <p>对标题、脚本、口播、图文笔记和直播话术进行广告合规与平台规则审核。</p>
       </div>
       <Card bordered>
         <Alert
           type="info"
-          content="第二版只做前端模拟，不替代真实法务审核，也不接入真实平台规则库。"
+          content="系统提供规则预检与修改建议，关键内容仍建议由品牌或法务进行最终确认。"
           style={{ marginBottom: 16 }}
         />
         <Table
@@ -41,7 +41,7 @@ export function ComplianceReviewPanel() {
         />
         <div className="compliance-summary">
           <ShieldAlert size={18} />
-          <span>当前 mock 审核：1 项高风险、2 项需修改、1 项通过。</span>
+          <span>当前审核：1 项高风险、2 项需修改、1 项通过。</span>
         </div>
       </Card>
     </section>

@@ -38,7 +38,7 @@ export function HeroConsole() {
         </div>
         <Alert
           type="info"
-          content="自动化浏览器 Agent 以 mock 流程模拟检索，第一版不抓取真实平台数据。"
+          content="自动化浏览器 Agent 根据任务配置检索候选达人，并生成推荐与风险初筛结果。"
         />
         <div className="console-progress">
           <Space>

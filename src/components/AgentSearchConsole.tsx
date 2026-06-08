@@ -5,9 +5,9 @@ import { agentSearchTask } from '../data/agentSearchLogs'
 const Step = Steps.Step
 
 const taskQueue = [
-  { title: '关键词检索', status: '已完成', detail: '小红书、抖音、微博候选池已模拟生成。' },
+  { title: '关键词检索', status: '已完成', detail: '小红书、抖音、微博候选池已生成。' },
   { title: '公开资料抽取', status: '已完成', detail: '粉丝量、均播、标签和风险线索已抽取。' },
-  { title: '联系方式状态判断', status: '进行中', detail: '模拟判断邮箱、MCN、平台私信等可触达方式。' },
+  { title: '联系方式状态判断', status: '进行中', detail: '判断邮箱、MCN、平台私信等可触达方式。' },
   { title: '报价线索清洗', status: '待执行', detail: '等待下一批候选达人进入询价池。' },
 ]
 
@@ -17,7 +17,7 @@ export function AgentSearchConsole() {
       <div className="section-heading">
         <span className="eyebrow">Browser Agent</span>
         <h2>自动化浏览器 Agent 检索</h2>
-        <p>第一版用 mock 数据模拟检索策略、公开资料抽取、去重、风险初筛和推荐理由生成。</p>
+        <p>根据投放 Brief 生成检索策略，完成公开资料抽取、去重、风险初筛和推荐理由生成。</p>
       </div>
       <div className="agent-grid">
         <Card className="agent-card" bordered>

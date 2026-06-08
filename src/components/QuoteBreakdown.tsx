@@ -12,7 +12,7 @@ export function QuoteBreakdown() {
       </div>
       <Card bordered>
         <div className="quote-total">
-          <span>mock 总预算</span>
+          <span>总预算</span>
           <strong>¥{total.toLocaleString()}</strong>
         </div>
         <Table

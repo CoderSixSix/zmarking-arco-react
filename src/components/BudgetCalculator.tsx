@@ -27,7 +27,7 @@ export function BudgetCalculator() {
       <div className="section-heading">
         <span className="eyebrow">Budget & Quote</span>
         <h2>预算计算器与报价拆解</h2>
-        <p>报价模型来自本地 CSV 结构抽象，第一版用 mock 数据展示预算拆分和投放预估。</p>
+        <p>基于达人费用、内容制作、投流预算和服务费，快速测算预算拆分和投放预估。</p>
       </div>
       <div className="budget-grid">
         <Card bordered>
@@ -69,7 +69,7 @@ export function BudgetCalculator() {
           <div className="tag-row">
             <Tag color="orange">预计 {budgetPreset.creatorCount} 位达人</Tag>
             <Tag color="arcoblue">周期 {budgetPreset.durationDays} 天</Tag>
-            <Tag color="green">mock 转化 {budgetPreset.conversions.toLocaleString()}</Tag>
+            <Tag color="green">预计转化 {budgetPreset.conversions.toLocaleString()}</Tag>
           </div>
         </Card>
       </div>

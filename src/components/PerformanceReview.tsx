@@ -12,7 +12,7 @@ export function PerformanceReview() {
       <div className="section-heading">
         <span className="eyebrow">Performance Review</span>
         <h2>数据复盘预览</h2>
-        <p>第二版不引入图表库，使用 Arco 指标、表格和进度条表达平台贡献与 ROI mock。</p>
+        <p>汇总不同平台的曝光、互动、转化和 ROI，辅助下一轮投放优化。</p>
       </div>
       <div className="review-grid">
         <Card bordered>

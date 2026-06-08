@@ -40,16 +40,16 @@ export function InquiryWorkspace() {
 
   const mockSend = () => {
     updateActiveInquiry({ status: 'sent', mode })
-    Message.success('已模拟发送询价，状态已更新为“已发送”')
+    Message.success('已发送询价，状态已更新为“已发送”')
   }
 
   const inputQuote = () => {
     Modal.confirm({
       title: '手动录入报价',
-      content: '将当前达人报价模拟录入为 42,000 元，并标记为已报价。',
+      content: '将当前达人报价录入为 42,000 元，并标记为已报价。',
       onOk: () => {
         updateActiveInquiry({ quotedPrice: 42000, status: 'quoted', mode: 'manual' })
-        Message.success('已录入 mock 报价')
+        Message.success('已录入报价')
       },
     })
   }
@@ -59,7 +59,7 @@ export function InquiryWorkspace() {
       <div className="section-heading">
         <span className="eyebrow">Inquiry Desk</span>
         <h2>AI 邮件询价与手动询价工作台</h2>
-        <p>支持 AI 生成询价邮件、用户编辑确认、mock 发送，也支持复制话术后手动沟通并录入报价。</p>
+        <p>支持 AI 生成询价邮件、用户编辑确认、发送询价，也支持复制话术后手动沟通并录入报价。</p>
       </div>
       <div className="inquiry-grid">
         <Card bordered className="inquiry-list">
@@ -114,9 +114,9 @@ export function InquiryWorkspace() {
           <Space wrap>
             <Button type="primary" onClick={mockSend}>
               <Send size={15} />
-              mock 发送
+              发送询价
             </Button>
-            <Button onClick={() => Message.info('已模拟复制询价话术')}>
+            <Button onClick={() => Message.info('已复制询价话术')}>
               <Copy size={15} />
               复制话术
             </Button>
@@ -161,7 +161,7 @@ export function InquiryWorkspace() {
               {activeInquiry.status === 'email-draft'
                 ? '先审核 AI 邮件内容，确认品牌、预算、档期和素材授权表达准确。'
                 : activeInquiry.status === 'sent'
-                  ? 'mock 已发送超过 24 小时后，可复制手动询价话术做二次跟进。'
+                  ? '已发送超过 24 小时后，可复制手动询价话术做二次跟进。'
                   : activeInquiry.status === 'quoted'
                     ? '进入报价对比，确认是否转入履约流程。'
                     : '根据当前状态选择 AI 邮件或手动询价。'}

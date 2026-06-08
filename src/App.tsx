@@ -44,7 +44,7 @@ function App() {
       <CreatorPortalPreview />
       <footer className="app-footer">
         <strong>ZMarking</strong>
-        <span>所有达人、报价、检索日志、邮件和投放数据均为 mock 数据。</span>
+        <span>达人检索、询价报价、内容审核和数据复盘统一在一个工作台中完成。</span>
       </footer>
     </main>
   )

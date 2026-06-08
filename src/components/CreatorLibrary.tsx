@@ -26,7 +26,7 @@ export function CreatorLibrary() {
         <div>
           <span className="eyebrow">Creator Library</span>
           <h2>达人推荐库</h2>
-          <p>达人均为 mock 数据，来源包括 Agent 检索、用户录入和历史合作。</p>
+          <p>整合 Agent 检索、用户录入和历史合作资源，辅助筛选优先询价对象。</p>
         </div>
         <div className="library-controls">
           <Select value={platform} onChange={setPlatform} style={{ width: 140 }}>
@@ -76,7 +76,7 @@ export function CreatorLibrary() {
             </div>
             <div className="detail-block">
               <strong>建议询价方式</strong>
-              <p>{selectedCreator.contactStatus === 'available' ? '优先 AI 邮件询价，可由用户确认后 mock 发送。' : '建议用户手动通过 MCN 或平台私信发起询价。'}</p>
+              <p>{selectedCreator.contactStatus === 'available' ? '优先 AI 邮件询价，可由用户确认后发送。' : '建议用户手动通过 MCN 或平台私信发起询价。'}</p>
             </div>
           </div>
         ) : null}

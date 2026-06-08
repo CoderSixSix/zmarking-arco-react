@@ -7,7 +7,7 @@ export function PlatformMatrix() {
       <div className="section-heading">
         <span className="eyebrow">Platform Matrix</span>
         <h2>国内平台能力矩阵</h2>
-        <p>用 mock 数据表达各平台内容形态、适合场景、达人类型、核心指标和合规风险。</p>
+        <p>对比各平台内容形态、适合场景、达人类型、核心指标和合规风险。</p>
       </div>
       <Card bordered>
         <Table

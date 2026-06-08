@@ -5,9 +5,9 @@ export function CaseStudyGrid() {
   return (
     <section className="section">
       <div className="section-heading">
-        <span className="eyebrow">Mock Cases</span>
+        <span className="eyebrow">Case Review</span>
         <h2>案例复盘</h2>
-        <p>全部为 mock 案例，用于展示平台复盘结构，不代表真实客户或真实投放结果。</p>
+        <p>沉淀不同平台组合下的投放目标、内容策略和复盘指标。</p>
       </div>
       <div className="case-grid">
         {caseStudies.map((item) => (

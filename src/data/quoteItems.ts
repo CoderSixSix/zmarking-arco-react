@@ -15,7 +15,7 @@ export const quoteItems: QuoteItem[] = [
     tax: 20160,
     serviceFee: 33600,
     total: 389760,
-    notes: '报价来自 mock 询价回收。',
+    notes: '报价来自询价回收。',
   },
   {
     quoteId: 'q-002',
@@ -47,6 +47,6 @@ export const quoteItems: QuoteItem[] = [
     tax: 8700,
     serviceFee: 14500,
     total: 168200,
-    notes: '模拟投流预算包。',
+    notes: '平台投流预算包。',
   },
 ]
