@@ -4,7 +4,7 @@ export const inquiries: CreatorInquiry[] = [
   {
     id: 'inq-001',
     creatorId: 'c-001',
-    campaignId: 'camp-001',
+    campaignId: 'camp-beauty-618',
     mode: 'ai-email',
     status: 'email-draft',
     subject: 'ZMarking 合作询价｜国货美妆新品小红书种草',
@@ -19,7 +19,7 @@ export const inquiries: CreatorInquiry[] = [
   {
     id: 'inq-002',
     creatorId: 'c-002',
-    campaignId: 'camp-002',
+    campaignId: 'camp-beauty-618',
     mode: 'manual',
     status: 'quoted',
     subject: '3C 新品测评合作询价',
@@ -34,7 +34,7 @@ export const inquiries: CreatorInquiry[] = [
   {
     id: 'inq-003',
     creatorId: 'c-004',
-    campaignId: 'camp-003',
+    campaignId: 'camp-local-food',
     mode: 'ai-email',
     status: 'sent',
     subject: '成都门店探店合作询价',

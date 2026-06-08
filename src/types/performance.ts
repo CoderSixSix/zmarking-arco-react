@@ -1,4 +1,5 @@
 export type CampaignOverview = {
+  id: string
   name: string
   brand: string
   category: string
@@ -16,6 +17,7 @@ export type CampaignOverview = {
 }
 
 export type PerformanceMetric = {
+  campaignId: string
   platform: string
   exposure: number
   interactions: number

@@ -1,6 +1,7 @@
 import type { CampaignOverview } from '../types/performance'
 
 export const campaignOverview: CampaignOverview = {
+  id: 'camp-beauty-618',
   name: '国货美妆新品 618 前种草战役',
   brand: '某国货美妆品牌',
   category: '美妆个护',
@@ -16,3 +17,41 @@ export const campaignOverview: CampaignOverview = {
   expectedRoi: 2.8,
   progress: 46,
 }
+
+export const campaignOptions: CampaignOverview[] = [
+  campaignOverview,
+  {
+    id: 'camp-3c-launch',
+    name: '3C 新品上市测评战役',
+    brand: '某 3C 数码品牌',
+    category: '3C 数码',
+    objective: 'B站深度测评 + 抖音新品曝光',
+    budget: 1200000,
+    platforms: ['B站', '抖音', '京东内容生态'],
+    stage: '达人筛选中',
+    nextAction: '确认 3 位测评 UP 主报价，并补充京东内容生态导购达人。',
+    risk: '数码参数表达需与产品白皮书一致，避免夸大续航和性能。',
+    expectedExposure: 3600000,
+    expectedInteractions: 218000,
+    expectedConversions: 9600,
+    expectedRoi: 3.1,
+    progress: 38,
+  },
+  {
+    id: 'camp-local-food',
+    name: '餐饮连锁城市探店计划',
+    brand: '某餐饮连锁品牌',
+    category: '本地生活',
+    objective: '视频号本地探店 + 抖音团购转化',
+    budget: 450000,
+    platforms: ['视频号', '抖音', '微博'],
+    stage: '内容审核中',
+    nextAction: '确认门店探店脚本，补充团购活动规则和素材授权说明。',
+    risk: '团购价格、适用门店和使用时间需在内容中说明完整。',
+    expectedExposure: 1800000,
+    expectedInteractions: 86000,
+    expectedConversions: 18500,
+    expectedRoi: 2.4,
+    progress: 62,
+  },
+]

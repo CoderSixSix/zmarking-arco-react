@@ -3,6 +3,7 @@ import type { ComplianceCheck } from '../types/compliance'
 export const complianceChecks: ComplianceCheck[] = [
   {
     id: 'risk-001',
+    campaignId: 'camp-beauty-618',
     assetType: '标题',
     platform: '小红书',
     conclusion: '需修改',
@@ -12,6 +13,7 @@ export const complianceChecks: ComplianceCheck[] = [
   },
   {
     id: 'risk-002',
+    campaignId: 'camp-beauty-618',
     assetType: '脚本',
     platform: '抖音',
     conclusion: '高风险',
@@ -21,6 +23,7 @@ export const complianceChecks: ComplianceCheck[] = [
   },
   {
     id: 'risk-003',
+    campaignId: 'camp-beauty-618',
     assetType: '图文笔记',
     platform: '小红书',
     conclusion: '通过',
@@ -30,6 +33,7 @@ export const complianceChecks: ComplianceCheck[] = [
   },
   {
     id: 'risk-004',
+    campaignId: 'camp-local-food',
     assetType: '直播话术',
     platform: '抖音',
     conclusion: '需修改',

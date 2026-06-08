@@ -37,6 +37,229 @@ body {
     var(--bg);
 }
 
+.product-shell {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.product-sider {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  padding: 18px 12px;
+  background: #ffffff;
+  border-right: 1px solid var(--border);
+}
+
+.product-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 18px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.product-brand div {
+  display: grid;
+  gap: 3px;
+}
+
+.product-brand strong {
+  font-size: 18px;
+}
+
+.product-brand span:last-child {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.menu-item-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.product-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 28px;
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(16px);
+}
+
+.product-topbar h1 {
+  margin-top: 4px;
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.campaign-switcher {
+  width: min(520px, 48vw);
+  margin-top: 6px;
+}
+
+.product-content {
+  padding: 24px;
+}
+
+.workspace-view {
+  display: grid;
+  gap: 18px;
+}
+
+.workflow-guide {
+  margin-bottom: 18px;
+}
+
+.workflow-guide-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.workflow-guide-head div {
+  display: grid;
+  gap: 4px;
+}
+
+.workflow-guide .arco-steps-item {
+  cursor: pointer;
+}
+
+.workflow-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.workflow-compare-item {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 9px;
+  min-height: 104px;
+  padding: 12px;
+  text-align: left;
+  color: var(--text);
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.workflow-compare-item:hover,
+.workflow-compare-item.active {
+  border-color: rgba(249, 115, 22, 0.55);
+  box-shadow: 0 10px 24px rgba(249, 115, 22, 0.1);
+  transform: translateY(-1px);
+}
+
+.workflow-compare-item.stage-marker {
+  border-style: dashed;
+  border-color: rgba(249, 115, 22, 0.65);
+}
+
+.workflow-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--orange);
+  border-radius: 999px;
+}
+
+.workflow-copy {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.workflow-copy strong,
+.workflow-copy small {
+  overflow-wrap: anywhere;
+}
+
+.workflow-copy small {
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.workflow-tags {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 1 / -1;
+  gap: 6px;
+}
+
+.workflow-compare-item .arco-tag {
+  grid-column: 1 / -1;
+  width: fit-content;
+}
+
+.view-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.view-heading h2 {
+  margin-top: 4px;
+}
+
+.workspace-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.workspace-metrics.compact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+}
+
+.workspace-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.campaign-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+}
+
+.status-list {
+  display: grid;
+  gap: 10px;
+}
+
+.status-list div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  background: #f9fafb;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
 button,
 input,
 textarea {
@@ -816,7 +1039,8 @@ main {
   .case-grid,
   .budget-results,
   .command-metrics,
-  .review-metrics {
+  .review-metrics,
+  .workflow-compare-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -864,7 +1088,8 @@ main {
   .budget-results,
   .library-controls,
   .sla-grid,
-  .creator-actions {
+  .creator-actions,
+  .workflow-compare-grid {
     grid-template-columns: 1fr;
   }
 }

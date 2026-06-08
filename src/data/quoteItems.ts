@@ -3,7 +3,7 @@ import type { QuoteItem } from '../types/quote'
 export const quoteItems: QuoteItem[] = [
   {
     quoteId: 'q-001',
-    campaignId: 'camp-001',
+    campaignId: 'camp-beauty-618',
     platform: '小红书',
     itemCategory: '达人费用',
     itemName: 'A 级美妆达人图文/短视频',
@@ -19,7 +19,7 @@ export const quoteItems: QuoteItem[] = [
   },
   {
     quoteId: 'q-002',
-    campaignId: 'camp-001',
+    campaignId: 'camp-beauty-618',
     platform: '抖音',
     itemCategory: '内容制作',
     itemName: '短视频脚本与剪辑服务',
@@ -35,7 +35,7 @@ export const quoteItems: QuoteItem[] = [
   },
   {
     quoteId: 'q-003',
-    campaignId: 'camp-001',
+    campaignId: 'camp-beauty-618',
     platform: '跨平台',
     itemCategory: '平台投流',
     itemName: '内容加热与搜索占位',
